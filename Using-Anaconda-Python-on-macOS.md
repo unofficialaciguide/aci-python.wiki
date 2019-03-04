@@ -20,7 +20,7 @@ j () {
 }
 ```
 
-The `psa` command is short for "python source activate". When called from bash, it will execute `source activate` using any additional arguments passed on the command line (using the $@ shell variable). To activate your aci environment, just type `psa aci`. If you create additional environments for other code you're working with (recommended), you can switch between them easily. 
+The `psa` command is short for "python source activate". When called from bash, it will execute `source activate` using any additional arguments passed on the command line (using the $@ shell variable). To activate your aci environment, just type `psa aci`. To switch to another [previously created] Python environment, just type `psa SomeOtherEnvironment`. If you create additional environments for other code you're working with (recommended), you can switch between them easily. 
 
 The `j` function runs jupyter notebook without having to type "jupyter notebook". Additional arguments are read via the $@ shell environment variable.
 
