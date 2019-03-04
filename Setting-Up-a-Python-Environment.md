@@ -14,6 +14,6 @@ The [Anaconda distribution](https://www.anaconda.com/distribution/) is an easy w
 
 [Active State](https://www.activestate.com/products/activepython/downloads/) provides a Python distribution for Windows, macOS, and Linux. 
 
-macOS users can also use Homebrew to install Python3, if preferred.
+macOS users can use Homebrew to install Python3, if preferred.
 
 And of course, you can always [download Python directly from the source](https://www.python.org/downloads/), as well.
