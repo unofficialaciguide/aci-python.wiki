@@ -5,3 +5,13 @@ Jupyter notebook uses the [iPython kernel](https://ipython.readthedocs.io/en/sta
 To start the Jupyter notebook, open a new terminal window, activate your Python environment, and then type "jupyter notebook".
 
 [[img/00_starting.png]]
+
+You'll notice that the startup output includes a URL with security token. This allows you to re-access the notebook if you close out your browser by accident or on purpose (the notebook server will continue to run until you hit Ctrl-C in the terminal window).
+
+Jupyter will also open your default browser and show directory contents from where you launched it:
+
+[[img/00_window.png]]
+
+When you double-click a file with the .ipynb extension, you see a window like this:
+
+[[img/01_overview.png]]
