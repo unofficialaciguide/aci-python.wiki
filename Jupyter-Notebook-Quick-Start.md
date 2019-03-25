@@ -16,7 +16,7 @@ When you double-click a file with the .ipynb extension, Jupyter opens a new wind
 
 [[img/01_overview.png]]
 
-You'll notice the code is broken up into groups, with several lines per *cell*, though some cells have text content instead. In our screenshot above, the first cell is highlighted with a thin blue band to indicate the selection. If you double-click in this cell, it will provide an interface to edit the content using Markdown, like this:
+You'll notice the code is broken up into groups, with several lines per *cell*, though some cells have text content instead. In our screenshot above, the first cell is highlighted with a thin blue band to indicate the selection. If you double-click in this cell, it will provide an interface to edit the content using [https://www.markdownguide.org](Markdown), like this:
 
 [[img/01_cell_edit]]
 
@@ -48,4 +48,3 @@ Finally, if you want to save the code as a Python .py file, use the **File** -> 
 
 However, not all output functions in Jupyter work in plain Python code (eg, calling an object directly in Jupyter notebook will display the object's contents or information, while 
 displaying the output in a terminal window requires wrapping the object in a print() statement.
-
