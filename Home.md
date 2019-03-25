@@ -8,11 +8,10 @@ Installing/configuring Python for ACI automation.
 
 Jupyter Notebook
 * [Official docs](https://jupyter-notebook.readthedocs.io/en/stable/)
-* [Jupyter quick ref] - coming soon
+* [Jupyter quick ref](https://github.com/unofficialaciguide/aci-python/wiki/Jupyter-Notebook-Quick-Start) 
 
 
 Official Cisco Python Stuff
 * [ACI Toolkit](https://github.com/datacenter/acitoolkit) - Python 2.7
 * [Cobra](https://github.com/datacenter/cobra) - Python 2.7, Python 3.4
 * [PyACI](https://github.com/datacenter/pyaci) - Python 3.x. Woot woot!
-
