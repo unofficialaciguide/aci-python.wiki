@@ -18,7 +18,7 @@ When you double-click a file with the .ipynb extension, Jupyter opens a new wind
 
 You'll notice the code is broken up into groups, with several lines per *cell*, though some cells have text content instead. In our screenshot above, the first cell is highlighted with a thin blue band to indicate the selection. If you double-click in this cell, it will provide an interface to edit the content using [https://www.markdownguide.org](Markdown), like this:
 
-[[img/01_cell_edit]]
+[[img/01_cell_edit.png]]
 
 To "save" or more accurately, to "execute" that set of content styling, simply click the "Run" button in the navigation, or use the keyboard to press "Shift+Enter".
 
