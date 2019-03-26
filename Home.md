@@ -12,6 +12,6 @@ Jupyter Notebook
 
 
 Official Cisco Python Stuff
-* [[img/py27.png]][ACI Toolkit](https://github.com/datacenter/acitoolkit) - Python 2.7
-* [[img/py27.png]][Cobra](https://github.com/datacenter/cobra) - Python 2.7, Python 3.4
-* [[img/py3x.png]][PyACI](https://github.com/datacenter/pyaci) - Python 3.x. Woot woot!
+* [[img/py27.png]] [ACI Toolkit](https://github.com/datacenter/acitoolkit) - Python 2.7
+* [[img/py27.png]] [Cobra](https://github.com/datacenter/cobra) - Python 2.7, Python 3.4
+* [[img/py3x.png]] [PyACI](https://github.com/datacenter/pyaci) - Python 3.x. Woot woot!
