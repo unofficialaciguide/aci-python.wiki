@@ -8,5 +8,5 @@ macOS users can use Homebrew to install Python3, if preferred.
 
 And of course, you can always [download Python directly from the source](https://www.python.org/downloads/), as well.
 
-If you need help selecting a Python 3 distribution, go with Anaconda. The bundled data analytics libraries are convenient, and the code in this repository were developed using the Anaconda distribution.
+If you aren't sure which Python 3 distribution to install, go with Anaconda. The bundled data analytics libraries are convenient, and the code in this repository were developed using the Anaconda distribution. If you already have Python 3, you just need to [setup your environment](set up virtualenv).
 
