@@ -8,5 +8,5 @@ The high-level steps are:
 
 The specific steps will vary if you're running [macOS](Using-Anaconda-Python-on-macOS), [Windows](Using-Anaconda-Python-on-Windows), or a Linux/Unix-based OS.
 
-[[Installing Python 3]]
-[[Set up Virtualenv]]
+[[Installing Python 3]]  
+[[Set up Virtualenv]]  
