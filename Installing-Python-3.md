@@ -7,3 +7,6 @@ The [Anaconda distribution](https://www.anaconda.com/distribution/) is an easy w
 macOS users can use Homebrew to install Python3, if preferred.
 
 And of course, you can always [download Python directly from the source](https://www.python.org/downloads/), as well.
+
+If you need help selecting a Python 3 distribution, go with Anaconda. The bundled data analytics libraries are convenient, and the code in this repository were developed using the Anaconda distribution.
+
