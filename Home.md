@@ -8,7 +8,7 @@ Installing/configuring Python for ACI automation.
 
 Jupyter Notebook
 * [Official docs](https://jupyter-notebook.readthedocs.io/en/stable/)
-* [Jupyter quick start](https://github.com/unofficialaciguide/aci-python/wiki/Jupyter-Notebook-Quick-Start) 
+* [Jupyter quick start](https://github.com/unofficialaciguide/aci-python/wiki/Jupyter-Notebook-Quick-Start) for ACI users
 
 
 Official Cisco Python Stuff
